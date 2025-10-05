@@ -1,0 +1,18 @@
+{
+  "summary": "This Professional Services Agreement between the Government of Saskatchewan (Client) and a Consultant outlines the terms for specified services, emphasizing the Consultant's independence, professional standards, and responsibility for errors. The Consultant must avoid conflicts of interest, comply with laws, and perform under a registered Professional Engineer or Geoscientist. The agreement details service changes, jobsite safety, and timely decision-making by the Client. Compensation adjustments, team composition, and termination conditions are specified, including payment terms and intellectual property ownership. Confidentiality obligations, payment processes, and compliance with tax and workers' compensation laws are outlined. Key legal provisions include indemnification, dispute resolution via mediation and arbitration, and governing law under Saskatchewan jurisdiction. The agreement restricts assignments, ensures survival of liability provisions, and defines notice delivery methods.",
+  "legal_elements": {
+    "parties": [
+      "Government of Saskatchewan (Client)",
+      "Consultant"
+    ],
+    "execution_date": "",
+    "tenure": "",
+    "services_scope": "Provision of specified services under a registered Professional Engineer or Geoscientist, adhering to professional standards and client specifications.",
+    "fees_and_expenses": "Fees as per Schedule B, monthly invoicing, and compensation adjustments for delays.",
+    "confidentiality_clause": "Both parties and affiliates must not disclose Confidential Information except for service performance, with details in Schedule C.",
+    "intellectual_property_rights": "Client owns materials developed during the agreement.",
+    "termination_clause": "Client can terminate for unaddressed conflicts of interest or other specified conditions, with obligations for return of materials and payment based on fee schedule or expenses.",
+    "dispute_resolution": "Mediation followed by arbitration if unresolved.",
+    "governing_law": "Saskatchewan law, with jurisdiction in Saskatchewan courts or arbitration."
+  }
+}
